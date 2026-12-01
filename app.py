@@ -3,7 +3,7 @@ import streamlit as st
 
 st.set_page_config(page_title="DwaBdil", page_icon="💊", layout="centered")
 
-MEDICAMENTS: list[dict[str, Any]] = [
+MEDICAMENTS: list[dict[str, Any]] = []
     # --- 1. PARACETAMOL (22 entries) ---
     {"nom": "Doliprane 100mg (Sachet, boîte de 12)", "marque": "Doliprane", "portion": "100mg / sachet", "molecule": "paracetamol", "prix": 8.60},
     {"nom": "Doliprane 100mg (Suppositoire, boîte de 10)", "marque": "Doliprane", "portion": "100mg / suppo", "molecule": "paracetamol", "prix": 8.60},
