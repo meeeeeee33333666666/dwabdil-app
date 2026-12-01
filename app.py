@@ -58,4 +58,4 @@ MEDICAMENTS: list[dict[str, Any]] = [
     {"nom": "Cataflam 25mg (Dragée)", "marque": "Cataflam", "portion": "25mg / dragée", "molecule": "diclofenac", "prix": 22.40},
     {"nom": "Cataflam 50mg (Dragée, boîte de 20)", "marque": "Cataflam", "portion": "50mg / dragée", "molecule": "diclofenac", "prix": 42.60},
     {"nom": "Difal 25mg (Suppositoire)", "marque": "Difal", "portion": "25mg / suppo", "molecule": "diclofenac", "prix": 11.10},
-    {"nom": "Difal 100mg (Suppositoire)", "marque": "Difal", "portion": "100mg / suppo", "molecule": "diclofenac", "prix": 30.
+    {"nom": "Difal 100mg (Suppositoire)", "marque": "Difal", "portion": "100mg / suppo", "molecule": "diclofenac", "prix": 30.}
